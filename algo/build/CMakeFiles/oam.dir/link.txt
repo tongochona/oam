@@ -1,0 +1,1 @@
+/usr/bin/cc CMakeFiles/oam.dir/src/srv6_oam.c.o CMakeFiles/oam.dir/src/utils.c.o CMakeFiles/oam.dir/src/ipv6.c.o CMakeFiles/oam.dir/src/main.c.o -o oam 

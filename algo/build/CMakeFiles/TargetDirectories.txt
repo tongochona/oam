@@ -1,0 +1,3 @@
+/home/ngochoan/oam/algo/build/CMakeFiles/oam.dir
+/home/ngochoan/oam/algo/build/CMakeFiles/edit_cache.dir
+/home/ngochoan/oam/algo/build/CMakeFiles/rebuild_cache.dir
