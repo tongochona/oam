@@ -1,3 +1,24 @@
+## Sử dụng chương trình ping/traceroute
+
+### Xây dựng chương trình
+
+```bash
+cd algo/build
+make ..
+```
+### Chạy chương trình
+
+```bash
+sudo ./oam ping -src <source> -dst <destination> via <segment-list>
+sudo ./oam trace -src <source> -dst <destination> via <segment-list>
+```
+
+## Xây dựng topology
+
+```bash
+sudo python3 mytopo.py
+```
+
 ## Sử dụng eBPF
 
 ### Biên dịch file c thành file object
